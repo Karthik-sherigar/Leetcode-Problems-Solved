@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1748-sum-of-unique-elements) |
+| [2351-first-letter-to-appear-twice](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2418-sort-the-people) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0645-set-mismatch) |
+| [2351-first-letter-to-appear-twice](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2351-first-letter-to-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Sorting
 |  |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1748-sum-of-unique-elements) |
+| [2351-first-letter-to-appear-twice](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2351-first-letter-to-appear-twice) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Stack
 |  |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1927-sum-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2351-first-letter-to-appear-twice](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2418-sort-the-people) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/3090-maximum-length-substring-with-two-occurrences) |
