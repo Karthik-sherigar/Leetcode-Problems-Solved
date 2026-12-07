@@ -412,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0206-reverse-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/3483-unique-3-digit-even-numbers) |
 ## Bracket Sequences
 |  |
@@ -504,4 +505,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0455-assign-cookies) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
