@@ -16,11 +16,12 @@ class Solution {
             al.add(current.val);
             current = current.next;
         }
-        Collections.reverse(al);
-        ListNode head1 = head;
-        for(int i = 0; i<al.size(); i++){
-            head1.val = al.get(i);
-            head1=head1.next;
+        current = head;
+        int i = al.size()-1;
+        while(current!=null){
+            current.val = al.get(i);
+            i--;
+            current = current.next;
         }
         return head;
     }
