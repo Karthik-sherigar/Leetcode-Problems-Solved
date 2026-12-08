@@ -10,19 +10,12 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        List<Integer> al = new ArrayList();
-        ListNode current = head;
-        int c = 0;
-        while(current!=null){
-            c++;
-            current = current.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast!=null && fast.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        int middle = c/2;
-        current = head;
-        while(middle!=0){
-            current = current.next;
-            middle--;
-        }
-        return current;
+        return slow;
     }
 }
