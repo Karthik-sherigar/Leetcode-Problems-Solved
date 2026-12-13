@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0636-exclusive-time-of-functions](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0867-transpose-matrix) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0234-palindrome-linked-list) |
 | [0636-exclusive-time-of-functions](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0636-exclusive-time-of-functions) |
+| [0682-baseball-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1021-remove-outermost-parentheses) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [1688-count-of-matches-in-tournament](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1688-count-of-matches-in-tournament) |
