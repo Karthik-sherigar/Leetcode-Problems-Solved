@@ -1,26 +1,25 @@
 class Solution {
     public int calPoints(String[] operations) {
-        Stack <Integer> stack = new Stack();
-        for(int i = 0; i<operations.length; i++){
-            if(operations[i].equals("C")){
-                stack.pop();
-            }else if(operations[i].equals("D")){
-                int top = stack.peek()*2;
-                stack.push(top);
-            }else if(operations[i].equals("+")){
-                int top1 = stack.pop();
-                int top2 = stack.pop();
-                int sum = top1+top2;
-                stack.push(top2);
-                stack.push(top1);
-                stack.push(sum);
+        Deque<Integer> d = new ArrayDeque();
+        for(String s:operations){
+            if(s.equals("C")){
+                d.pop();
+            }else if(s.equals("D")){
+                int d1 = d.peek()*2;
+                d.push(d1);
+            }else if(s.equals("+")){
+                int top = d.pop();
+                int top2 = d.peek();
+                int sum = top+top2;
+                d.push(top);
+                d.push(sum);
             }else{
-                stack.push(Integer.parseInt(operations[i]));
+                d.push(Integer.parseInt(s));
             }
         }
         int res = 0;
-        while(!stack.isEmpty()){
-            res+=stack.pop();
+        while(!d.isEmpty()){
+            res = res+d.pop();
         }
         return res;
     }
