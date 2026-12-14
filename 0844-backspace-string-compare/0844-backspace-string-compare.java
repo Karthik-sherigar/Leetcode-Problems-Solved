@@ -16,14 +16,14 @@ class Solution {
                 st2.push(c);
             }
         }
-        String s1 = "";
+        StringBuilder s1 = new StringBuilder();
         for(Character c: st1){
-            s1+=c+"";
+            s1.append(c);
         }
-        String t1 = "";
-        for(Character c: st2){
-            t1+=c+"";
+        StringBuilder t1 = new StringBuilder();
+         for(Character c: st2){
+            t1.append(c);
         }
-        return s1.equals(t1);
+        return s1.toString().equals(t1.toString());
     }
 }
