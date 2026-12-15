@@ -8,12 +8,11 @@ class Solution {
                 d.push(c);
             }
         }
-        String res = "";
+        StringBuilder res = new StringBuilder();
         while(!d.isEmpty()){
-            res = res+d.pop()+"";
+            res.append(d.pop());
         }
-        StringBuilder sb = new StringBuilder(res);
-        String r = sb.reverse().toString();
+        String r = res.reverse().toString();
         return r;
     }
 }
