@@ -1,17 +1,19 @@
 class Solution {
     public boolean isValid(String s) {
-        LinkedList<Character> l = new LinkedList();
-        for(char i: s.toCharArray()){
-            if(i=='(' || i=='[' || i=='{'){
-                l.addLast(i);
-            }
-            else if(l.size()!=0 && i==')' && l.peekLast()=='(' || l.size()!=0 && i=='}' && l.peekLast()=='{' || l.size()!=0 && i==']' && l.peekLast()=='[' ){
-                l.removeLast();
-            }
-            else {
-                return false;
+        Deque<Character> d = new ArrayDeque();
+        for(char c:s.toCharArray()){
+            if(c=='(' || c=='{' || c=='['){
+                d.push(c);
+            }else{
+                if(d.isEmpty()){
+                    return false;
+                }
+                char top = d.pop();
+                if((c==')' && top!='(') || (c=='}' && top!='{') || (c==']' && top!='[')){
+                    return false;
+                }
             }
         }
-        return l.isEmpty();
+        return d.isEmpty();
     }
 }
