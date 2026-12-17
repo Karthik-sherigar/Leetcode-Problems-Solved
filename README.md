@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0136-single-number) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
@@ -255,12 +257,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0877-stone-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1406-stone-game-iii) |
 ## Minimax
@@ -378,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0125-valid-palindrome) |
