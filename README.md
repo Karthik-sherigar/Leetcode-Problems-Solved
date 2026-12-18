@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0594-longest-harmonious-subsequence) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0496-next-greater-element-i) |
 | [0636-exclusive-time-of-functions](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0739-daily-temperatures) |
@@ -258,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Dynamic Programming
