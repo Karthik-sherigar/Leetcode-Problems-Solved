@@ -9,9 +9,9 @@ class Solution {
             if(!d.isEmpty()){
                 res[i] = d.peek()-i;
             }
-            if(d.isEmpty()){
-                d.push(i);
-            }
+            // if(d.isEmpty()){
+            //     res[i]=0;
+            // }
             d.push(i);
         }
         return res;
