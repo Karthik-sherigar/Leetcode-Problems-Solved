@@ -12,9 +12,6 @@ class Solution {
             if(tickets[first]!=0){
                 q.offer(first);
             }
-            if(tickets[k]==0){
-                break;
-            }
         }
         return count;
     }
