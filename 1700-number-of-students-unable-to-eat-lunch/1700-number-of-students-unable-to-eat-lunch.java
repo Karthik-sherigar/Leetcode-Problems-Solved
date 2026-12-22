@@ -6,7 +6,20 @@ class Solution {
         }
         int i = 0;
         int c = 0;
-        while(true){
+        // while(true){
+        //     int f = d.poll();
+        //     if(f==sandwiches[i]){
+        //         c = 0;
+        //         i++;
+        //     }else{
+        //         d.offer(f);
+        //         c++;
+        //     }
+        //     if(c==d.size()){
+        //         break;
+        //     }
+        // }
+        for(int j = 0; c!=d.size(); j++){
             int f = d.poll();
             if(f==sandwiches[i]){
                 c = 0;
@@ -15,9 +28,7 @@ class Solution {
                 d.offer(f);
                 c++;
             }
-            if(c==d.size()){
-                break;
-            }
+
         }
         return d.size();
     }
