@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
+| [0649-dota2-senate](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0649-dota2-senate) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2073-time-needed-to-buy-tickets) |
 ## Enumeration
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0649-dota2-senate](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0844-backspace-string-compare) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0680-valid-palindrome-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1323-maximum-69-number) |
