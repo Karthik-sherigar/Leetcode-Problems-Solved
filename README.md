@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0636-exclusive-time-of-functions](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0636-exclusive-time-of-functions) |
+| [0641-design-circular-deque](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0641-design-circular-deque) |
 | [0645-set-mismatch](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0704-binary-search) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0649-dota2-senate) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2073-time-needed-to-buy-tickets) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0641-design-circular-deque) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -579,5 +582,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
