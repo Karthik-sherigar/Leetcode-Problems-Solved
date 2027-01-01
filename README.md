@@ -442,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0367-valid-perfect-square) |
@@ -654,4 +655,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1302-deepest-leaves-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
