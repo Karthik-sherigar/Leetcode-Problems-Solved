@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2418-sort-the-people) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1446-consecutive-characters](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1446-consecutive-characters) |
 | [1544-make-the-string-great](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1796-second-largest-digit-in-a-string) |
 | [1927-sum-game](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Karthik-sherigar/Leetcode-Problems-Solved/tree/master/2243-calculate-digit-sum-of-a-string) |
